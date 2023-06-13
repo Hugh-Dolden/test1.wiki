@@ -4,4 +4,3 @@ Commit changes<P>
 Update file<P>
 Commit updated file<P>
 <p>
-[second page](https://github.com/Hugh-Dolden/test1/wiki/Second_page)
