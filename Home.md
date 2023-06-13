@@ -3,3 +3,5 @@ Create a file<P>
 Commit changes<P>
 Update file<P>
 Commit updated file<P>
+<p>
+[Goto to second page](https://github.com/Hugh-Dolden/test1/wiki/Second-page)
