@@ -1,5 +1,5 @@
 # Hugh's first test project
-Create a file
-Commit changes
-Update file
-Commit updated file
+Create a file<P>
+Commit changes<P>
+Update file<P>
+Commit updated file<P>
