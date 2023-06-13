@@ -1,2 +1,2 @@
-Hugh's first sidebar
+Hugh's first sidebar<p>
 Probably a good place for links
